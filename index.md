@@ -80,7 +80,6 @@ in their country.
 
 ## Contact
 
-Questions, problems or ideas? Email us at
-**TODO-OWNER: add your support email address here before publishing**.
+Questions, problems or ideas? Email us at <appsupport.mjc@gmail.com>.
 
 [Privacy policy](privacy-policy.html)
