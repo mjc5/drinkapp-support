@@ -2,9 +2,9 @@
 
 Drink App does not collect, store or share any personal information.
 
-Player names, your settings, your age confirmation and which cards you have
-already seen are saved only on your device, so the app works without an internet
-connection. They are never sent to
+Player names, the custom cards you write, your settings, your age confirmation
+and which cards you have already seen are saved only on your device, so the app
+works without an internet connection. They are never sent to
 us or to anyone else.
 
 When you share a night recap, the picture is made on your device and handed
