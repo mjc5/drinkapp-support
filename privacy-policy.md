@@ -1,6 +1,6 @@
-# Drink App privacy policy
+# Pour Decisions privacy policy
 
-Drink App does not collect, store or share any personal information.
+Pour Decisions does not collect, store or share any personal information.
 
 Player names, the custom cards and house rules you write, your settings, your
 age confirmation and which cards you have already seen are saved only on your
@@ -9,9 +9,9 @@ us or to anyone else.
 
 When you share a night recap, the picture is made on your device and handed
 to your phone's share sheet. It only goes where you choose to send it, and
-Drink App itself never uploads it.
+Pour Decisions itself never uploads it.
 
-Drink App has no accounts, ads, analytics or tracking.
+Pour Decisions has no accounts, ads, analytics or tracking.
 
 Deleting the app removes everything it saved.
 
