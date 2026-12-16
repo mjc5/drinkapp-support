@@ -2,10 +2,16 @@
 
 Mr. Drinky does not collect, store or share any personal information.
 
-Player names, the custom cards and house rules you write, your settings, your
+Player names and photos, the custom cards and house rules you write, your settings, your
 age confirmation and which cards you have already seen are saved only on your
 device, so the app works without an internet connection. They are never sent to
 us or to anyone else.
+
+Player photos are optional. If you add one, you take it with your camera or
+pick it from your photo library when you choose to; Mr. Drinky only sees the
+photo you pick, not the rest of your library. The photo is made smaller and
+saved in Mr. Drinky's own storage on your device, and is never uploaded.
+Removing the photo or the player deletes it.
 
 When you share a night recap, the picture is made on your device and handed
 to your phone's share sheet. It only goes where you choose to send it, and

@@ -15,7 +15,7 @@ card can be played with water, juice or anything else in your glass.
 
 1. **Pick a mode** on the main menu.
 2. **Tap Play and add players.** Most modes need at least 2 players; Couples
-   is for exactly 2.
+   is for exactly 2. Pick the game length on the same screen.
 3. **Read the card out loud** and do what it says. Cards with a player's name
    have **Done** and **Refused** buttons. Tapping the card also counts as Done.
 4. **Tap or swipe left** for the next card. Swipe right, or tap **Back**, to go
@@ -47,8 +47,14 @@ rule shows at the top of the screen until it ends.
   another player.
 - **House rules:** in Settings, add your group's own rules. They are shown at
   the start of every game.
-- **Cards per game:** choose 10, 15 or 20 in Settings. Kings Cup always uses
-  all 52 cards.
+- **Game length:** after tapping Play, slide to pick anything from 5 cards to
+  the whole deck. Kings Cup always uses all 52 cards. (In version 1.0, choose
+  10, 15 or 20 in Settings.)
+- **Mix modes:** turn on Mix modes on the main menu and tap two or more modes,
+  like Party and Spicy, to deal from all of them in one game. Kings Cup plays
+  on its own. (From version 1.1.)
+- **Player photos:** on the players screen, tap a player's circle to take or
+  choose a photo. It pops up on their cards. (From version 1.1.)
 
 ## FAQ
 
@@ -56,9 +62,15 @@ rule shows at the top of the screen until it ends.
 No. Everything runs on your phone, offline.
 
 **Do you collect my data?**
-No. Player names, custom cards, house rules and settings are saved only on
-your phone and never sent anywhere. There are no accounts, ads, analytics or
+No. Player names and photos, custom cards, house rules and settings are saved
+only on your phone and never sent anywhere. There are no accounts, ads, analytics or
 tracking. See the [privacy policy](privacy-policy.html).
+
+**Where do player photos go?**
+Nowhere. They are saved in Mr. Drinky's own storage on your phone and never
+uploaded. Mr. Drinky only sees the photo you pick, not the rest of your
+library. Removing the photo or the player deletes it. If you said no to the
+camera, you can allow it in the Settings app, under Mr. Drinky.
 
 **What happens to the recap picture when I share it?**
 It is made on your phone and handed to your phone's share sheet. It only goes
