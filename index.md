@@ -66,6 +66,11 @@ No. Player names and photos, custom cards, house rules and settings are saved
 only on your phone and never sent anywhere. There are no accounts, ads, analytics or
 tracking. See the [privacy policy](privacy-policy.html).
 
+**Can I stop a card from coming up again?**
+Yes (from version 1.1). During a game, open the pause menu and tap Hide this
+card. To bring it back, go to Settings, then Hidden cards. Kings Cup always
+plays all 52 cards, so its cards can't be hidden.
+
 **Where do player photos go?**
 Nowhere. They are saved in Mr. Drinky's own storage on your phone and never
 uploaded. Mr. Drinky only sees the photo you pick, not the rest of your
