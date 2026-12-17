@@ -53,6 +53,9 @@ rule shows at the top of the screen until it ends.
 - **Mix modes:** turn on Mix modes on the main menu and tap two or more modes,
   like Party and Spicy, to deal from all of them in one game. Kings Cup plays
   on its own. (From version 1.1.)
+- **Sound effects:** turn them on or off in Settings. The ring/silent switch
+  on your iPhone mutes them too, and your music keeps playing. (From version
+  1.1.)
 - **Player photos:** on the players screen, tap a player's circle to take or
   choose a photo. It pops up on their cards. (From version 1.1.)
 
