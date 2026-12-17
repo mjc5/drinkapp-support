@@ -13,6 +13,10 @@ photo you pick, not the rest of your library. The photo is made smaller and
 saved in Mr. Drinky's own storage on your device, and is never uploaded.
 Removing the photo or the player deletes it.
 
+Mr. Drinky counts how many games you play to the end, on your device only,
+to decide when to show Apple's standard "rate this app" prompt. If you leave
+a rating, it goes to Apple through that prompt, not to us.
+
 When you share a night recap, the picture is made on your device and handed
 to your phone's share sheet. It only goes where you choose to send it, and
 Mr. Drinky itself never uploads it.
